@@ -6,7 +6,7 @@ teclado), que también funciona en el móvil y en Linux.
 Está hecho en Rust con egui, igual que [DexFiles](https://github.com/manoloGith/DexFiles) y
 [DexPdfCraft](https://github.com/manoloGith/DexPdfCraft), sobre la misma capa Android compartida,
 [craft-android](https://github.com/manoloGith/craft-android): ratón completo, teclado físico,
-teclado en pantalla, selector de archivos con escritura de vuelta al documento, cierre y
+teclado en pantalla, un diálogo de abrir y guardar como el del escritorio, cierre y
 reapertura fiables y un informe de diagnóstico que se copia sin adb.
 
 - **Pestañas que no se pierden**: las pestañas abiertas y el texto sin guardar vuelven al abrir la

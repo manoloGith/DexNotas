@@ -1,0 +1,1 @@
+Open and Save As use a desktop-style file dialog (places, details list, path bar, search, keyboard) instead of the Android picker; the Android picker stays for other locations.

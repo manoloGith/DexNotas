@@ -1,0 +1,1 @@
+Abrir y Guardar como usan un diálogo como el del escritorio (lugares, lista con detalles, ruta, búsqueda, teclado) en vez del selector de Android, que sigue para otras ubicaciones.
